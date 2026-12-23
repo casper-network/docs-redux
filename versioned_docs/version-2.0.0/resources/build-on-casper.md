@@ -31,6 +31,7 @@ The Casper Ecosystem is growing every day through the addition of new dApps and 
 - [CSPR.cloud](https://cspr.build/cspr-cloud/)
 - [CSPR.click](https://docs.cspr.click/)
 - [NOWNodes Casper API](https://docs.nownodes.io/cspr)
+- [node101 Casper RPC](https://node101.io/en/rpc/docs/network/casper)
 
 ### Open Source Software
 - [Ecosystem Open Source Software](./casper-open-source-software.md)
